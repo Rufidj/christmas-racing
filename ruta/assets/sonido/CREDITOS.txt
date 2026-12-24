@@ -1,0 +1,16 @@
+Musica y sonidos de Christmas Racing (DemoRuta)
+===============================================
+
+Musica: propia, compuesta con Onda Tracker (generadores en OndaTracker/tools/):
+  carrera_1.ogg  "Ventisca a fondo"     (christmas_racing.js 1)
+  carrera_2.ogg  "Neon helado"          (christmas_racing.js 2)
+  carrera_3.ogg  "Ultima recta"         (christmas_racing.js 3)
+  menu.ogg       "Junto a la chimenea"  (christmas_racing.js menu)
+  navidad.ogg    "Cascabeles a fondo"   (navidad.js) - arreglo de "Jingle Bells" (J. L. Pierpont, 1857, dominio publico)
+
+Motor (CC0, dominio publico):
+  motor_0..5.wav "Racing car engine sound loops" - domasx2
+                                                 https://opengameart.org/content/racing-car-engine-sound-loops
+
+Resto de efectos (derrape, viento, choque, adelantar, marcha, control, meta, cataratas, pez, fuegos, cascabeles):
+  sintetizados por los scripts de tools/ (propios de DemoRuta).

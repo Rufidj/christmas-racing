@@ -1,0 +1,20 @@
+CHRISTMAS RACING - creditos
+===========================
+
+Juego hecho con BennuGD2 y su motor 3D libmod_3d (version web: WebAssembly + WebGL2).
+
+Modelos 3D (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
+  "Ferrari f40"     - Black Snow      https://sketchfab.com/3d-models/ferrari-f40-52a66c41cfcd4f999fb1b1c49bf24d70
+  "Suv Car"         - Futurealiti     https://sketchfab.com/3d-models/suv-car-a8cb5f05f13341af8b1cfc0958f88260
+  "Coconut Palm"    - evolveduk       https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
+  "Curly Palm"      - evolveduk       https://sketchfab.com/3d-models/curly-palm-00f2b57dd0e844edbeb116034fa471ec
+  "Rock"            - Siesta          https://sketchfab.com/3d-models/rock-b66d5b63deb447299ca3effa904bc789
+  "Rock02"          - plasmaernst     https://sketchfab.com/3d-models/rock02-b87a85f760d94295a592f5ae4f8f9f96
+  "Old Tree"        - gelmi.com.br    https://sketchfab.com/3d-models/old-tree-5793911821d04f73926ac4ab1d46727a
+  "tree low-poly"   - Ricardo Sanchez https://sketchfab.com/3d-models/tree-low-poly-4cd243eb74c74b3ea2190ebcec0439fb
+  Cambios: reescalados, optimizados, ruedas y cabina separadas; en el SUV la pintura se cambia de color.
+
+Publico: "Animated Human" de Quaternius (CC0).
+Texturas de terreno y asfalto: ambientCG.com (CC0) - lista en ruta/assets/tex/LICENCIA_ambientCG.txt
+Musica y sonidos: ver ruta/assets/sonido/CREDITOS.txt
+Fuentes: Lato y Noto Sans (SIL Open Font License) - ruta/assets/*-LICENCIA.txt

@@ -1,0 +1,33 @@
+Texturas fotograficas (terreno, asfalto, hormigon): ambientCG.com, licencia CC0 1.0 (dominio publico).
+Procesadas con tools/texturas_foto.py y tools/texturas.py (relieve y oclusion horneados, retoque arcade).
+  boca <- Concrete036
+  bosque_especial <- ScatteredLeaves009
+  bosque_roca <- Rock028
+  bosque_suelto <- Ground067
+  bosque_vegetal <- Grass001
+  boveda <- Concrete031
+  canon_especial <- Ground111
+  canon_roca <- Rock064
+  canon_suelto <- Ground105
+  canon_vegetal <- Grass004
+  costa_especial <- Ground098
+  costa_roca <- Rock052
+  costa_suelto <- Ground080
+  costa_vegetal <- Ground037
+  cumbre_especial <- Snow014
+  cumbre_roca <- Rock026
+  cumbre_suelto <- Gravel022
+  cumbre_vegetal <- Snow015
+  montana_especial <- Rocks006
+  montana_roca <- Rock058
+  montana_suelto <- Gravel041
+  montana_vegetal <- Grass003
+  niebla_especial <- Ground041
+  niebla_roca <- Rock035
+  niebla_suelto <- Ground036
+  niebla_vegetal <- Moss002
+  sierra_especial <- Ground111
+  sierra_roca <- Rock029
+  sierra_suelto <- Ground105
+  sierra_vegetal <- Grass006
+  asfalto_costa <- Asphalt025C, asfalto_bosque <- Asphalt023S, asfalto_montana <- Asphalt026C
